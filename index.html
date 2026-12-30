@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Landing page demonstrativa e fictícia de personal trainer, criada apenas como exemplo de portfólio.">
+  <title>Alex Exemplo — Personal Trainer (Demonstração)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo principal</a>
+
+  <p class="demo-banner" role="note">
+    <strong>Projeto demonstrativo:</strong> marca, preços, depoimentos e contatos são fictícios. Nenhum agendamento real é realizado.
+  </p>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Alex Exemplo — voltar ao início">
+      <svg class="brand-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+        <rect x="3" y="18" width="7" height="12" rx="2"></rect>
+        <rect x="13" y="13" width="7" height="22" rx="2"></rect>
+        <rect x="20" y="21" width="8" height="6"></rect>
+        <rect x="28" y="13" width="7" height="22" rx="2"></rect>
+        <rect x="38" y="18" width="7" height="12" rx="2"></rect>
+      </svg>
+      <span>Alex <strong>Exemplo</strong></span>
+    </a>
+
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span aria-hidden="true">☰</span>
+      <span>Menu</span>
+    </button>
+
+    <nav id="menu-principal" class="main-nav" aria-label="Navegação principal">
+      <a href="#beneficios">Benefícios</a>
+      <a href="#planos">Planos</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a class="nav-cta" href="#agendamento">Agendar avaliação</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section id="inicio" class="hero" aria-labelledby="titulo-principal">
+      <div class="hero-copy">
+        <p class="eyebrow">Treino personalizado · Exemplo fictício</p>
+        <h1 id="titulo-principal">Constância, técnica e um plano feito para a sua rotina.</h1>
+        <p class="hero-text">
+          Uma landing page demonstrativa para apresentar serviços de personal trainer,
+          planos e um fluxo simples de agendamento — sem promessas milagrosas e sem dados reais.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#agendamento">Montar mensagem de agendamento</a>
+          <a class="button button-secondary" href="#planos">Ver planos fictícios</a>
+        </div>
+        <ul class="hero-highlights" aria-label="Destaques do serviço fictício">
+          <li>Avaliação inicial demonstrativa</li>
+          <li>Treino ajustado ao objetivo</li>
+          <li>Acompanhamento de evolução</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 520 460" role="img" aria-label="">
+          <defs>
+            <linearGradient id="heroGradient" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#16324f"></stop>
+              <stop offset="100%" stop-color="#0d766e"></stop>
+            </linearGradient>
+          </defs>
+          <rect x="24" y="24" width="472" height="412" rx="36" fill="url(#heroGradient)"></rect>
+          <circle cx="410" cy="96" r="58" fill="#f4c95d" opacity="0.9"></circle>
+          <circle cx="110" cy="366" r="82" fill="#ffffff" opacity="0.08"></circle>
+          <path d="M96 330 L190 236 L258 286 L356 170 L432 226" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"></path>
+          <circle cx="190" cy="236" r="17" fill="#f4c95d"></circle>
+          <circle cx="356" cy="170" r="17" fill="#f4c95d"></circle>
+          <g fill="#ffffff">
+            <rect x="116" y="108" width="26" height="76" rx="8"></rect>
+            <rect x="152" y="88" width="26" height="116" rx="8"></rect>
+            <rect x="178" y="136" width="74" height="20" rx="8"></rect>
+            <rect x="252" y="88" width="26" height="116" rx="8"></rect>
+            <rect x="288" y="108" width="26" height="76" rx="8"></rect>
+          </g>
+          <rect x="92" y="372" width="336" height="18" rx="9" fill="#ffffff" opacity="0.28"></rect>
+          <rect x="92" y="372" width="238" height="18" rx="9" fill="#f4c95d"></rect>
+        </svg>
+        <p class="hero-card">
+          <strong>Progresso visível</strong>
+          <span>Metas pequenas, revisões periódicas e ajustes conforme a evolução.</span>
+        </p>
+      </div>
+    </section>
+
+    <section id="beneficios" class="section" aria-labelledby="titulo-beneficios">
+      <div class="section-heading">
+        <p class="eyebrow">Por que treinar com acompanhamento?</p>
+        <h2 id="titulo-beneficios">Benefícios do serviço</h2>
+        <p>Conteúdo genérico de demonstração, pensado para ser substituído pelas informações reais de um cliente.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="4"></circle>
+            <circle cx="24" cy="24" r="7" fill="currentColor"></circle>
+          </svg>
+          <h3>Plano sob medida</h3>
+          <p>Exercícios, volume e intensidade organizados de acordo com objetivo, experiência e disponibilidade.</p>
+        </article>
+
+        <article class="card">
+          <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <path d="M10 38 L20 26 L27 31 L39 15" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M31 15 H39 V23" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <h3>Evolução acompanhada</h3>
+          <p>Registro de cargas, frequência e percepções para ajustar o treino com base em dados, não em achismo.</p>
+        </article>
+
+        <article class="card">
+          <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <rect x="8" y="11" width="32" height="29" rx="5" fill="none" stroke="currentColor" stroke-width="4"></rect>
+            <path d="M8 20 H40 M17 7 V15 M31 7 V15" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"></path>
+          </svg>
+          <h3>Rotina possível</h3>
+          <p>Horários e frequência pensados para caber na semana real, facilitando a constância.</p>
+        </article>
+
+        <article class="card">
+          <svg class="card-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+            <path d="M24 6 L39 12 V23 C39 33 32 40 24 43 C16 40 9 33 9 23 V12 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"></path>
+            <path d="M17 24 L22 29 L32 18" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <h3>Técnica e segurança</h3>
+          <p>Correção de execução e progressão gradual para treinar com mais confiança.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="planos" class="section section-alt" aria-labelledby="titulo-planos">
+      <div class="section-heading">
+        <p class="eyebrow">Valores apenas ilustrativos</p>
+        <h2 id="titulo-planos">Planos fictícios</h2>
+        <p>Os preços abaixo são inventados para demonstração visual e não representam uma oferta real.</p>
+      </div>
+
+      <div class="plans-grid">
+        <article class="plan-card">
+          <h3>Essencial</h3>
+          <p class="plan-description">Para quem está começando e quer uma base bem montada.</p>
+          <p class="price"><span>R$ 199</span>/mês fictício</p>
+          <ul>
+            <li>2 sessões semanais demonstrativas</li>
+            <li>Plano de treino inicial</li>
+            <li>Revisão mensal fictícia</li>
+          </ul>
+          <a class="button button-secondary plan-link" href="#agendamento" data-plan="Essencial">Escolher Essencial</a>
+        </article>
+
+        <article class="plan-card plan-featured">
+          <p class="plan-badge">Mais escolhido no exemplo</p>
+          <h3>Performance</h3>
+          <p class="plan-description">Acompanhamento mais próximo para evoluir com consistência.</p>
+          <p class="price"><span>R$ 349</span>/mês fictício</p>
+          <ul>
+            <li>3 sessões semanais demonstrativas</li>
+            <li>Ajustes quinzenais fictícios</li>
+            <li>Registro de evolução</li>
+            <li>Suporte em horário comercial fictício</li>
+          </ul>
+          <a class="button button-primary plan-link" href="#agendamento" data-plan="Performance">Escolher Performance</a>
+        </article>
+
+        <article class="plan-card">
+          <h3>Premium</h3>
+          <p class="plan-description">Frequência maior e acompanhamento detalhado no cenário fictício.</p>
+          <p class="price"><span>R$ 549</span>/mês fictício</p>
+          <ul>
+            <li>5 sessões semanais demonstrativas</li>
+            <li>Ajustes semanais fictícios</li>
+            <li>Relatório mensal fictício</li>
+            <li>Prioridade de agenda fictícia</li>
+          </ul>
+          <a class="button button-secondary plan-link" href="#agendamento" data-plan="Premium">Escolher Premium</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="depoimentos" class="section" aria-labelledby="titulo-depoimentos">
+      <div class="section-heading">
+        <p class="eyebrow">Exemplos inventados</p>
+        <h2 id="titulo-depoimentos">Depoimentos fictícios</h2>
+        <p>Os relatos abaixo foram criados somente para demonstrar o layout. Não são avaliações de clientes reais.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <figure class="testimonial">
+          <blockquote>“Neste depoimento fictício, a aluna destaca que o treino ficou mais organizado e fácil de manter.”</blockquote>
+          <figcaption><strong>Marina Exemplo</strong><span>Personagem fictícia</span></figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <blockquote>“Neste relato inventado, o aluno valoriza a correção de técnica e a progressão gradual das cargas.”</blockquote>
+          <figcaption><strong>Lucas Exemplo</strong><span>Personagem fictício</span></figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <blockquote>“Nesta avaliação demonstrativa, a rotina de treinos foi adaptada a uma agenda apertada.”</blockquote>
+          <figcaption><strong>Camila Exemplo</strong><span>Personagem fictícia</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="agendamento" class="section section-alt" aria-labelledby="titulo-agendamento">
+      <div class="booking-layout">
+        <div class="booking-copy">
+          <p class="eyebrow">Demonstração interativa</p>
+          <h2 id="titulo-agendamento">Agendamento demo</h2>
+          <p>
+            Preencha o formulário para gerar uma prévia de mensagem. O botão final usa o número
+            placeholder <strong>5500000000000</strong>, portanto não envia mensagem para uma pessoa real.
+          </p>
+          <ul class="check-list">
+            <li>Nenhum dado é salvo ou enviado por esta página.</li>
+            <li>A mensagem é montada localmente no navegador.</li>
+            <li>Em um projeto real, o número placeholder deve ser substituído.</li>
+          </ul>
+        </div>
+
+        <form id="booking-form" class="booking-form" novalidate>
+          <div class="field">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" maxlength="60" placeholder="Ex.: Ana Exemplo" required>
+          </div>
+
+          <div class="field">
+            <label for="objetivo">Objetivo principal</label>
+            <select id="objetivo" name="objetivo" required>
+              <option value="">Selecione uma opção</option>
+              <option>Condicionamento físico</option>
+              <option>Hipertrofia</option>
+              <option>Emagrecimento saudável</option>
+              <option>Força</option>
+              <option>Retorno aos treinos</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="plano">Plano de interesse</label>
+            <select id="plano" name="plano" required>
+              <option value="">Selecione um plano fictício</option>
+              <option>Essencial</option>
+              <option>Performance</option>
+              <option>Premium</option>
+              <option>Ainda não sei</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="data">Data preferida</label>
+              <input id="data" name="data" type="date" required>
+            </div>
+
+            <div class="field">
+              <label for="horario">Horário preferido</label>
+              <select id="horario" name="horario" required>
+                <option value="">Selecione</option>
+                <option>07:00</option>
+                <option>09:00</option>
+                <option>12:00</option>
+                <option>17:00</option>
+                <option>19:00</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="mensagem">Mensagem adicional <span class="optional">(opcional)</span></label>
+            <textarea id="mensagem" name="mensagem" rows="4" maxlength="300" placeholder="Ex.: Prefiro treinar pela manhã."></textarea>
+          </div>
+
+          <button class="button button-primary button-full" type="submit">Gerar mensagem demo</button>
+
+          <div id="form-feedback" class="form-feedback" aria-live="polite" aria-atomic="true"></div>
+
+          <div id="message-preview" class="message-preview" hidden>
+            <h3>Prévia da mensagem</h3>
+            <p id="preview-text"></p>
+            <a id="whatsapp-link" class="button button-whatsapp button-full" href="#" target="_blank" rel="noopener noreferrer">
+              Abrir link placeholder do WhatsApp
+            </a>
+            <p class="placeholder-note">Número demonstrativo: 5500000000000. Não é um contato real.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Alex Exemplo</strong> — landing page fictícia para portfólio.</p>
+    <p>Marca, planos, preços, depoimentos e contato são demonstrativos. Nenhum serviço real é oferecido nesta página.</p>
+  </footer>
+</body>
+</html>
